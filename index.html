@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Validate password</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="website icon" href="favicon.png" type="image/png">
+  <script src="https://code.iconify.design/iconify-icon/1.0.8/iconify-icon.min.js"></script>
+</head>
+
+<body>
+  <div class="container">
+    <h1>Password</h1>
+
+    <div class="password">
+      <input type="password" maxlength="1" class="inputOne">
+      <input type="password" maxlength="1" class="inputTwo">
+      <input type="password" maxlength="1" class="inputThree">
+      <input type="password" maxlength="1" class="inputFour">
+      <input type="password" maxlength="1" class="inputFive">
+      <input type="password" maxlength="1" class="inputSix">
+      <input type="password" maxlength="1" class="inputSeven">
+      <input type="password" maxlength="1" class="inputHeight">
+    </div>
+
+    <div class="showPassword">
+      <input type="checkbox" id="show" onclick="handleChange()">
+      <label for="show">Afficher le mot de passe</label>
+    </div>
+    
+    <ul class="lists"></ul>
+
+    <div class="RR">
+      <input type="text" class="copy-password" readonly>
+      <button class="rr-btn" onclick="copy()">
+        <iconify-icon icon="material-symbols:content-copy" style="font-size: 20px;"></iconify-icon>
+      </button>
+    </div>
+
+    <button class="ee-btn" onclick="validatePassword()">Vérifier</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

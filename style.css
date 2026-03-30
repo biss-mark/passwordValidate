@@ -1,0 +1,117 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'poppins', sans-serif;
+}
+
+body {
+    background: #f3f3f3;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 10px;
+}
+
+.container {
+    background: white;
+    width: 100%;
+    max-width: 430px;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+h1 {
+    color: #5ADE8F;
+    font-size: 32px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.password {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 30px;
+}
+
+.password input {
+    width: 100%;
+    padding: 10px 0;
+    outline: none;
+    font-size: 20px;
+    border: 2px solid #888;
+    border-radius: 8px;
+    text-align: center;
+    font-weight: bold;
+
+}
+
+.password input:focus {
+    border-color: #5ADE8F;
+}
+
+.showPassword {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 10px;
+    justify-content: start;
+}
+
+.showPassword input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    accent-color: #65e59e;
+}
+
+.erreur {
+    color: red;
+    text-align: left;
+    margin-bottom: 10px;
+}
+
+.bon {
+    color: #5ADE8F;
+    text-align: left;
+    margin-bottom: 10px;
+}
+
+.RR {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    margin-bottom: 25px;
+}
+
+.RR input {
+    width: 100%;
+    border: none;
+    background: #efefef;
+    padding: 10px;
+    outline: none;
+}
+
+.rr-btn {
+    width: 50px;
+    border: none;
+    background: #5ADE8F;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+.ee-btn {
+    width: 180px;
+    padding: 10px;
+    border: none;
+    background: #5ADE8F;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 5px;
+    color: black;
+}
