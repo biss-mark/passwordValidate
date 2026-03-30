@@ -98,9 +98,11 @@ const validatePassword = () => {
 }
 
 const copy = () => {
-    copyPassword.select()
-    document.execCommand('copy');
-    setTimeout(() => {
-        alert('Code copié avec success');
-    }, 500);
+    if (copyPassword.value.trim() !== '') {
+        copyPassword.select()
+        document.execCommand('copy');
+        setTimeout(() => {
+            alert('Code copié avec success');
+        }, 500);
+    }
 }
